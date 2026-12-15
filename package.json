@@ -1,0 +1,14 @@
+{
+  "name": "pi-pizza-party",
+  "version": "0.1.0",
+  "description": "Throw a pizza party for your past pi sessions 🍕",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "extensions": ["./extensions/pizza-party.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
